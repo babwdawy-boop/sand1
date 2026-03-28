@@ -281,7 +281,18 @@
       text-align: center;
       color: gray;
       font-size: 14px;
-    }
+    }/*@media (max-width: 500px) {
+      .sidebar{
+        width: 0;
+        height: 0;
+        background-color: rgba(238, 232, 170, 0);
+        border-right: none;
+
+      }
+      .brand{
+
+      }
+    }*/
   </style>
 </head>
 <body>
@@ -290,7 +301,7 @@
     <aside class="sidebar">
       <div>
         <div class="brand">
-          <img src="../img/WhatsApp_Image_2025-11-02_at_16.21.10_8dbd2d5f-removebg-preview.png" class="brand-logo" alt="logo" />
+          <img src="../img/WhatsApp_Image_2025-11-02_at_16.21.10_8dbd2d5f-removebg-preview.png" class="brand-logo" id="bg_logo" alt="logo" />
           <div class="brand-text">
             <h3>SANAD</h3>
             <!--<small>Admin</small>-->
@@ -299,7 +310,7 @@
         <nav class="menu">
           <a href="../index.html" class="menu-item"><span>🏠</span> Home</a>
           <a href="./doctor.html" class="menu-item"><span>👥</span> doctor</a>
-          <a href="./log_in_in.html" class="menu-item"><span>🏠</span> Dashboard</a>
+          <a href="./loin_dashbord.html" class="menu-item"><span>🏠</span> Dashboard</a>
         </nav>
       </div>
     </aside>
@@ -399,6 +410,13 @@
   </div>
 
   <script>
+    const bg_logo =document.getElementById("bg_logo");
+    
+        
+     
+
+
+
     const saveBtn = document.getElementById('saveBtn');
     const themeSwitch = document.getElementById('themeSwitch');
     const body = document.body;

@@ -56,7 +56,7 @@
             left: 0;
             background-color: #0d2c48d1 ;
             z-index: -1;
-        }.dentist h1{
+        }.dentist h3{
             font-size: 50px;
             color: rgb(255, 255, 255);
             text-shadow: var(--shado--);
@@ -131,6 +131,47 @@
             width: 80%;
             
             
+        } @media (max-width: 750px) {
+            .dentist h3{
+                font-size: xx-large;
+            }
+            .section{
+                width: 90%;
+            }.section img{
+                width: 40%;
+                height: 200px;
+            }.section .sec_text h2{
+                font-size: large;
+                margin: 5px 0;
+            }.section .sec_text ul li{
+                font-size: large;
+                margin: 13px 0;
+            }.section .sec_text ul li span{
+                font-size: medium;
+                margin-left: 5px;
+            }.linkes ul li{
+                width: 35px;
+            }.linkes ul li svg{
+                width: 25px;
+            }.secton_2{
+                flex-direction: column;
+            }.secton_2 .card{
+                width: 90%;
+                margin: 5px 0;
+            }.secton_2 .card h2{
+                font-size: large;
+            }.secton_2 .card p span{
+                font-size: small;
+            }
+        }@media (max-width: 500px) {
+            .section{
+                flex-direction: column;
+            }.section img{
+                width: 100%;
+                margin-bottom: 10px;
+            }.section .sec_text{
+                width: 90%;
+            }
         }
     </style>
 </head>
@@ -171,7 +212,12 @@
                         <a href="./team.html" class="dropdown-item">Our psychiatrist</a>
                         <a href="./testimonial.html" class="dropdown-item">Testimonial</a>
                         <a href="./appointment.html" class="dropdown-item">Appointment</a>
-                        <a href="./doctor.html" class="dropdown-item active">doctor</a>                    </div>
+                        <a href="./doctor.html" class="dropdown-item active">doctor</a> 
+                        <a href="./abut_au.html" class="dropdown-item">about sanad</a>
+                        <a href="./doctor.html" class="dropdown-item">doctor</a> 
+                        <a href="./settings.html" class="dropdown-item">Login doctor</a> 
+                        <a href="./log_in.html" class="dropdown-item">Login</a>    
+                    </div>
                 </div>
                 <a href="./contact.html" class="nav-item nav-link">Contact</a>
             </div>
@@ -182,7 +228,7 @@
     <!--end nav -->
     <div class="doctor">
         <div class="dentist">
-            <h1>psychiatrist and neurologist</h1>
+            <h3>psychiatrist and neurologist</h3>
             <h6>Home / doctor psychiatrist </h6>
         </div>
         <div class="section">

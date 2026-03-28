@@ -1,6 +1,6 @@
 /********** Template CSS **********/
 :root {
-    --primary: #06A3DA;
+    --primary: #03b5f6;
     --secondary: #F57E57;
     --light: #EEF9FF;
     --dark: #091E3E;
@@ -82,6 +82,10 @@ h6,
     transition: .5s;
     outline: none;
     border-radius: 5px;
+}@media (max-width: 576px){
+.btn{
+    
+}
 }
 
 .btn-primary,
@@ -445,7 +449,7 @@ h6,
       padding: 3px;
       border: 1px solid var(--bg-color);
       border-radius: 5px;
-}@media (max-width: 576px){
+}@media (max-width: 750px){
     .foters{
         flex-direction: column;
     }.foters .download .form_ a{
@@ -456,3 +460,46 @@ h6,
         border-radius: 0;
     }
 }
+
+
+
+
+
+
+
+
+
+
+/*********************btn***************/
+.btn_go{
+            width: 100%;
+            padding: 10px;
+            background-color: var(--primary-blue);
+            border-radius: 10px;
+            text-decoration: none;
+            color: whitesmoke;
+            font-size: large;
+            font-weight: 500;
+            text-transform: capitalize;
+            text-align: center;
+            position: relative;
+            transition: 1s;
+            z-index: 1;
+        }.btn_go:hover{
+            color: var(--primary-blue);
+            background-color: #06a2da00;
+        }.btn_go::before{
+            content: " ";
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            top: 0;
+            left: 0;
+            background-color: var(--primary-blue);
+            border-radius: 10px;
+            transition: 2s;
+            z-index: -1;
+        }.btn_go:hover::before{
+            right: 0;
+            width: 0;
+        }
